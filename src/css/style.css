@@ -1,0 +1,104 @@
+.main{
+    min-width: 100vw;
+    min-height: 100vh;
+    background: url(../img/bg-repeat.jpg) repeat ;
+    background-size: contain, cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.texto{
+    max-width: 300px;
+}
+.texto h1,h2{
+    color: #fff;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 100%;
+}
+.texto p{
+    color: #fff;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.quadro{
+    background-color: #fff;
+    max-width: 350px;
+    min-height: 378px;
+}
+
+.quadro .formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    padding: 10px;
+}
+.quadro .formulario input{
+    margin: 10px;
+    padding: 10px;
+    border: solid 1px black;
+    border-radius: 5px;
+    width: 300px;
+    height: 36px;
+    font-weight: 700;
+}
+.quadro .formulario textarea{
+    padding: 10px;
+    min-width: 300px;
+    height: 100px;
+    border: solid 1px black;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+.quadro .formulario p{
+    position: relative;
+    right: 70px;
+    margin-bottom: 10px;
+}
+
+.quadro .formulario .botao{
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #3CCC87;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+.botao:hover {
+    background-color: #3e9e46;
+    transform: scale(1.03);
+    transition: 0.2s;
+}
+
+/* estilo adicionado no js */
+
+.quadro .formulario input.ok,
+.quadro .formulario textarea.ok {
+  border: 2px solid #00C22B;
+}
+
+.quadro .formulario input.erro,
+.quadro .formulario textarea.erro {
+  border: 2px solid #F52E2E;
+}
+
+/* mensagem */
+.quadro .formulario small {
+  display: none;
+  color: #F52E2E;
+  font-size: 12px;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.quadro .formulario .campo small.show {
+  display: block;
+}
